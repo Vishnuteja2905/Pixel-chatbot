@@ -121,7 +121,7 @@ The main objective of Pixel is to build a simple and interactive Generative AI a
 
 GitHub: https://github.com/Vishnuteja2905
 
-LinkedIn: https://linkedin.com/in/sriramsetty-vishnu-teja-6a3bba288
+
 
 ---
 
